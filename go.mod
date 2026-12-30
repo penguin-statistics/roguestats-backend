@@ -1,8 +1,6 @@
 module exusiai.dev/roguestats-backend
 
-go 1.21
-
-toolchain go1.21.0
+go 1.22
 
 require (
 	entgo.io/contrib v0.4.6-0.20230725054517-9e1dadfef7fa
@@ -55,7 +53,7 @@ require (
 
 require (
 	github.com/agnivade/levenshtein v1.1.1 // indirect
-	github.com/andybalholm/brotli v1.0.5 // indirect
+	github.com/andybalholm/brotli v1.2.7 // indirect
 	github.com/cpuguy83/go-md2man/v2 v2.0.2 // indirect
 	github.com/google/uuid v1.3.1 // indirect
 	github.com/gorilla/websocket v1.5.0 // indirect
